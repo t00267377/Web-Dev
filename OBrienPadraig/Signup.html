@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Sign Up Page</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <form method="post" action="mailto:your-email@example.com" enctype="text/plain" class="form-example">
+
+
+        <fieldset>
+            <legend>Contact Details</legend>
+            <h2>Contact Information</h2>
+
+            <div class="form-example">
+                <label class="layout" for="nameinput">
+                    Name
+                </label>
+                <input class="layout" type="text" name="name" id="nameinput" required>
+            </div>
+
+            <div class="form-example">
+                <label class="layout" for="emailinput">
+                    Email
+                </label>
+                <input class="layout" type="email" name="email" id="emailinput" required>
+            </div>
+
+            <div class="form-example">
+                <label class="layout" for="phoneinput">
+                    Phone
+                </label>
+                <input class="layout" type="text" name="phone" id="phoneinput">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Membership</legend>
+            <h2>Select Your Membership Plan</h2>
+
+            <label for="plan">Choose a Plan:</label>
+            <select id="plan" name="membership-plan">
+                <option value="basic">Basic - &euro;30/month</option>
+                <option value="standard">Standard - &euro;50/month</option>
+                <option value="premium">Premium - &euro;80/month</option>
+            </select>
+
+            <p style="margin-top:10px;">
+                View full plan details:
+                <a href="Index.html#memberships">Membership Plans</a>
+
+            </p>
+        </fieldset>
+
+        <fieldset>
+    <legend>Fitness Goals</legend>
+    <h2>Your Fitness Goal</h2>
+
+    <div class="radio-row">
+        <label><input type="radio" name="goal" value="Weight Loss" checked> Weight Loss</label>
+        <label><input type="radio" name="goal" value="Muscle Gain"> Muscle Gain</label>
+        <label><input type="radio" name="goal" value="General Fitness"> General Fitness</label>
+    </div>
+    </fieldset>
+
+
+        <fieldset>
+            <legend>Additional Info</legend>
+            <h2>Anything else we should know?</h2>
+            <label for="feedback">Notes:</label>
+            <textarea name="feedback" id="feedback" rows="4" cols="10"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <input type="submit" id="sub" value="Submit">
+            <input type="reset" id="res" value="Reset">
+        </fieldset>
+    <div style="text-align:center; margin-top: 15px;">
+    <a id="home-button" href="Index.html">Back to Home</a>
+    </div>
+
+    </form>
+    
+    <div class="scroll-to-top">
+    <a id="scroll-to-top-button" href="#">Back to Top</a>
+    </div>
+
+</body>
+
+</html>
